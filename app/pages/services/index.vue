@@ -22,7 +22,7 @@
           <p class="font-mono text-sm uppercase tracking-widest text-secondary-600">
             {{ sections.hero.eyebrow }}
           </p>
-          <h1 class="mt-4 text-5xl font-bold tracking-tighter text-balance text-highlighted lg:text-7xl">
+          <h1 class="mt-4 text-4xl font-bold tracking-tighter text-balance text-highlighted lg:text-4xl">
             {{ sections.hero.title }}
           </h1>
           <p

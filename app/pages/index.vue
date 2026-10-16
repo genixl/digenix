@@ -29,7 +29,7 @@
             variant="subtle"
             icon="i-lucide-sparkles"
           />
-          <h1 class="mt-6 text-5xl font-bold tracking-tighter text-balance text-highlighted md:text-6xl lg:text-7xl">
+          <h1 class="mt-6 text-2xl font-bold tracking-tighter text-balance text-highlighted md:text-2xl lg:text-5xl">
             {{ sections.hero.title }} <span class="text-primary">{{ sections.hero.highlight }}</span>
           </h1>
           <p

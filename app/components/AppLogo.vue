@@ -1,6 +1,6 @@
 <template>
   <img
-    src="/digenix.png"
+    src="/devionIT.png"
     :alt="siteName"
     width="1526"
     height="470"

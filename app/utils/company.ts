@@ -1,6 +1,6 @@
 import type { NavigationMenuItem } from '@nuxt/ui'
 
-export const siteName = 'Digenix'
+export const siteName = 'Devion IT'
 
 export const navigation: NavigationMenuItem[] = [
   { label: 'Home', to: '/' },

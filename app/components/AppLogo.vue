@@ -1,6 +1,6 @@
 <template>
   <img
-    src="/LOGNER.JPG"
+    src="/LOGNER.jpg"
     :alt="siteName"
     width="2000"
     height="2000"

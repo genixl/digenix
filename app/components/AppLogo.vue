@@ -1,9 +1,9 @@
 <template>
   <img
-    src="/devionIT.png"
+    src="/LOGNER.JPG"
     :alt="siteName"
-    width="1526"
-    height="470"
-    class="h-7 w-auto"
+    width="2000"
+    height="2000"
+    class="h-12 w-auto"
   >
 </template>

@@ -490,7 +490,7 @@ useHead({
       '@type': 'Organization',
       'name': siteName,
       'url': url.value,
-      'logo': new URL('/devionIT.png', url.value).href,
+      'logo': new URL('/LOGNER.JPG', url.value).href,
       'description': description.value
     }).replaceAll('<', '\\u003c')
   }]

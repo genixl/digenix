@@ -33,7 +33,7 @@ export function usePageSeo({ title, seo, fallback }: PageSeoOptions) {
   const url = computed(() => new URL(route.path, siteUrl).href)
   const image = computed(() => {
     const source = seo()?.imageUrl ?? fallback()?.imageUrl
-    return source ? sizedImage(source, 1200, 630) : new URL('/devionIT.png', siteUrl).href
+    return source ? sizedImage(source, 1200, 630) : new URL('/LOGNER.JPG', siteUrl).href
   })
 
   useSeoMeta({

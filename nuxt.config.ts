@@ -8,6 +8,9 @@ export default defineNuxtConfig({
   devtools: {
     enabled: true
   },
+  nitro: {
+    sourceMap: true
+  }
 
   app: {
     head: {

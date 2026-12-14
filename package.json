@@ -15,7 +15,6 @@
     "db:seed": "tsx --env-file-if-exists=.env server/db/seed.ts"
   },
   "dependencies": {
-    "@iconify-json/lucide": "^1.2.129",
     "@iconify-json/simple-icons": "^1.2.94",
     "@neondatabase/serverless": "^1.1.0",
     "@nuxt/ui": "^4.11.0",
@@ -28,6 +27,7 @@
     "zod": "4.4.3"
   },
   "devDependencies": {
+    "@iconify-json/lucide": "^1.2.166",
     "@nuxt/eslint": "^1.17.0",
     "@types/node": "^26.6.3",
     "drizzle-kit": "^0.31.11",

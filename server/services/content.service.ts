@@ -1,7 +1,7 @@
 import { and, asc, desc, eq, like, type SQL } from 'drizzle-orm'
 import type { PgColumn, PgInsertValue, PgTable, PgUpdateSetSource, SelectedFields } from 'drizzle-orm/pg-core'
 import type { SelectResultFields } from 'drizzle-orm/query-builders/select.types'
-import { useDb } from '~~/server/db'
+import { useDb, withTransaction } from '~~/server/db'
 import {
   caseStudies,
   caseStudyResults,
@@ -213,7 +213,7 @@ export const caseStudyContent = {
   },
 
   create({ results, ...study }: CaseStudyInput) {
-    return useDb().transaction(async (tx) => {
+    return withTransaction(async (tx) => {
       const [row] = await tx.insert(caseStudies).values(study).returning()
       if (!row) return undefined
       if (results.length) await tx.insert(caseStudyResults).values(resultRows(row.id, results))
@@ -222,7 +222,7 @@ export const caseStudyContent = {
   },
 
   async update(id: number, { results, ...study }: CaseStudyInput) {
-    const outcome = await useDb().transaction(async (tx) => {
+    const outcome = await withTransaction(async (tx) => {
       const [existing] = await tx
         .select({ imagePublicId: caseStudies.imagePublicId })
         .from(caseStudies)
